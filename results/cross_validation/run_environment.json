@@ -1,0 +1,18 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "rasterio": "1.5.2",
+    "pyproj": "3.8.0",
+    "shapely": "2.2.0",
+    "joblib": "1.6.0"
+  },
+  "preserved_original_models_sha256": {
+    "fusion_rf.joblib": "746f67d7279732d575165c827864b16a026a8d39695350286a872c21c532e3c8",
+    "optical_rf.joblib": "352ad8f6e2c9030c1b1333c732ad76971ee5ec97fef6e3b947f63b9fd369246d",
+    "sar_rf.joblib": "0d354254324473e866f78e116e05df70e84e940e61c65c051c6f765103a61ade"
+  }
+}

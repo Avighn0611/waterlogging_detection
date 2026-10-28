@@ -1,0 +1,8 @@
+{
+  "model": "sar_rf",
+  "threshold": 0.15,
+  "input_valid_pixels": 262144,
+  "predicted_water_km2": 14.09808884738466,
+  "reference_labels_used": false,
+  "product": "surface-water estimate; no persistence or crop-damage claim"
+}

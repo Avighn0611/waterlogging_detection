@@ -1,0 +1,198 @@
+{
+  "selected_model": "optical_rf",
+  "selection_used_test": false,
+  "scopes": {
+    "all_india": {
+      "tiles": 68,
+      "models": {
+        "sar_rf": {
+          "tn": 12584271.0,
+          "fp": 484503.0,
+          "fn": 664925.0,
+          "tp": 1183222.0,
+          "pixels": 14916921.0,
+          "precision": 0.709482678499153,
+          "recall": 0.6402207183735926,
+          "f1": 0.6730745601660129,
+          "iou": 0.5072436927957473,
+          "false_positive_rate": 0.03707333220392364,
+          "accuracy": 0.9229446881162674
+        },
+        "optical_rf": {
+          "tn": 12882570.0,
+          "fp": 186204.0,
+          "fn": 111373.0,
+          "tp": 1736774.0,
+          "pixels": 14916921.0,
+          "precision": 0.9031689390102227,
+          "recall": 0.9397380186749215,
+          "f1": 0.9210906559713613,
+          "iou": 0.8537238657439153,
+          "false_positive_rate": 0.014248008267646222,
+          "accuracy": 0.9800510440458858
+        },
+        "fusion_rf": {
+          "tn": 12939057.0,
+          "fp": 129717.0,
+          "fn": 136415.0,
+          "tp": 1711732.0,
+          "pixels": 14916921.0,
+          "precision": 0.9295571042152131,
+          "recall": 0.9261882306980992,
+          "f1": 0.9278696095724301,
+          "iou": 0.8654447424089826,
+          "false_positive_rate": 0.009925720652908988,
+          "accuracy": 0.9821590527964853
+        },
+        "mndwi_threshold": {
+          "tn": 12338321.0,
+          "fp": 730453.0,
+          "fn": 245062.0,
+          "tp": 1603085.0,
+          "pixels": 14916921.0,
+          "precision": 0.6869761709472912,
+          "recall": 0.8674012402693075,
+          "f1": 0.7667172443644129,
+          "iou": 0.6216881253393314,
+          "false_positive_rate": 0.05589300113384775,
+          "accuracy": 0.9346034613979655
+        },
+        "vh_threshold": {
+          "tn": 12452164.0,
+          "fp": 616610.0,
+          "fn": 633643.0,
+          "tp": 1214504.0,
+          "pixels": 14916921.0,
+          "precision": 0.6632596332068894,
+          "recall": 0.6571468611533606,
+          "f1": 0.6601890977563157,
+          "iou": 0.49274796663525045,
+          "false_positive_rate": 0.04718193152624722,
+          "accuracy": 0.9161855854837604
+        }
+      },
+      "reference_valid_pixels": 14978593,
+      "scored_pixels": 14916921,
+      "total_pixels": 17825792,
+      "area_km2": {
+        "footprint": 1589.263087742672,
+        "input_valid": 1550.3275842093526,
+        "scored": 1330.30225087754,
+        "predicted_water_all_inputs": 200.18532939943805,
+        "predicted_water_scored": 171.39110656289412,
+        "reference_water_scored": 164.7338283827064
+      },
+      "selected_model_uncertainty": {
+        "blocks": 32,
+        "f1_95_interval": [
+          0.8756967689831344,
+          0.9445362780820902
+        ],
+        "iou_95_interval": [
+          0.7788795347189921,
+          0.8949016991029168
+        ],
+        "method": "1000 resamples of 0.25-degree spatial blocks, conditional on this one event; not cross-event uncertainty"
+      }
+    },
+    "core": {
+      "tiles": 15,
+      "models": {
+        "sar_rf": {
+          "tn": 2011766.0,
+          "fp": 145878.0,
+          "fn": 157061.0,
+          "tp": 733372.0,
+          "pixels": 3048077.0,
+          "precision": 0.8340881433039522,
+          "recall": 0.8236127816466821,
+          "f1": 0.8288173644658393,
+          "iou": 0.7076755915936432,
+          "false_positive_rate": 0.06760985593545553,
+          "accuracy": 0.9006130750633924
+        },
+        "optical_rf": {
+          "tn": 2081615.0,
+          "fp": 76029.0,
+          "fn": 29375.0,
+          "tp": 861058.0,
+          "pixels": 3048077.0,
+          "precision": 0.91886665805843,
+          "recall": 0.9670104320033063,
+          "f1": 0.9423240238136928,
+          "iou": 0.8909382883134567,
+          "false_positive_rate": 0.035237045592322,
+          "accuracy": 0.9654195087591291
+        },
+        "fusion_rf": {
+          "tn": 2104612.0,
+          "fp": 53032.0,
+          "fn": 37637.0,
+          "tp": 852796.0,
+          "pixels": 3048077.0,
+          "precision": 0.9414546690983278,
+          "recall": 0.9577318001466703,
+          "f1": 0.9495234823892519,
+          "iou": 0.9038978658455799,
+          "false_positive_rate": 0.024578660798537665,
+          "accuracy": 0.9702537042207267
+        },
+        "mndwi_threshold": {
+          "tn": 2010326.0,
+          "fp": 147318.0,
+          "fn": 73828.0,
+          "tp": 816605.0,
+          "pixels": 3048077.0,
+          "precision": 0.8471682904132384,
+          "recall": 0.9170875293256202,
+          "f1": 0.8807424248634027,
+          "iou": 0.7868987840050262,
+          "false_positive_rate": 0.06827725055662565,
+          "accuracy": 0.9274473709161547
+        },
+        "vh_threshold": {
+          "tn": 1988772.0,
+          "fp": 168872.0,
+          "fn": 156206.0,
+          "tp": 734227.0,
+          "pixels": 3048077.0,
+          "precision": 0.8130083191322325,
+          "recall": 0.8245729886470964,
+          "f1": 0.8187498187933084,
+          "iou": 0.693121433392649,
+          "false_positive_rate": 0.07826685032377909,
+          "accuracy": 0.8933498071078914
+        }
+      },
+      "reference_valid_pixels": 3059142,
+      "scored_pixels": 3048077,
+      "total_pixels": 3932160,
+      "area_km2": {
+        "footprint": 349.8180399200859,
+        "input_valid": 348.0092642502898,
+        "scored": 271.17780513038616,
+        "predicted_water_all_inputs": 98.12198518736844,
+        "predicted_water_scored": 83.41779711289954,
+        "reference_water_scored": 79.26499436330984
+      },
+      "selected_model_uncertainty": {
+        "blocks": 9,
+        "f1_95_interval": [
+          0.8500682872637932,
+          0.96456789227652
+        ],
+        "iou_95_interval": [
+          0.7392347812439458,
+          0.9315607352788191
+        ],
+        "method": "1000 resamples of 0.25-degree spatial blocks, conditional on this one event; not cross-event uncertainty"
+      }
+    }
+  },
+  "illustrations": {
+    "median_core": "India_1017769",
+    "worst_core": "India_769408",
+    "best_core": "India_180633",
+    "selection": "All tiles shown in demo; median/worst/best explicitly labelled, not used to define study area"
+  }
+}

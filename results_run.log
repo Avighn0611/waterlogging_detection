@@ -1,0 +1,92 @@
+Audited 100/446 image/label triplets
+Audited 200/446 image/label triplets
+Audited 300/446 image/label triplets
+Audited 400/446 image/label triplets
+Dataset audit: {"triplets": 446, "events": {"Bolivia": 15, "Ghana": 53, "India": 68, "Mekong": 30, "Nigeria": 18, "Pakistan": 28, "Paraguay": 67, "Somalia": 26, "Spain": 30, "Sri-Lanka": 42, "USA": 69}, "splits": {"validation": 68, "test": 68, "train": 310}, "core_tiles": 15, "study_bbox_wgs84": [92.5, 26.5, 93.7, 26.95], "overlap_check": "passed", "manifest_sha256": "7a09097bf435cad2450940bc28700971eae04e1911be62022df11d428c5741c5"}
+train: sampled 40/310 tiles
+train: sampled 80/310 tiles
+train: sampled 120/310 tiles
+train: sampled 160/310 tiles
+train: sampled 200/310 tiles
+train: sampled 240/310 tiles
+train: sampled 280/310 tiles
+train: sampled 310/310 tiles
+validation: sampled 40/68 tiles
+validation: sampled 68/68 tiles
+Training sar_rf: 455,085 sampled pixels; 3 features
+Saved sar_rf, threshold=0.15, time=7.3s
+Training optical_rf: 455,085 sampled pixels; 10 features
+Saved optical_rf, threshold=0.25, time=13.1s
+Training fusion_rf: 455,085 sampled pixels; 13 features
+Saved fusion_rf, threshold=0.35, time=14.9s
+Model selected on validation only: optical_rf
+Test 1/68 India_1017769: F1=0.9098218001589043; scored=172,971
+Test 2/68 India_1018317: F1=0.9692289329965581; scored=196,977
+Test 3/68 India_1018327: F1=0.9758830563355682; scored=262,142
+Test 4/68 India_103447: F1=0.9046042617960426; scored=163,567
+Test 5/68 India_1050276: F1=0.9066504627871396; scored=255,185
+Test 6/68 India_1068117: F1=0.8834843791824405; scored=229,712
+Test 7/68 India_1072277: F1=0.9612731858663869; scored=262,142
+Test 8/68 India_118868: F1=0.4826077753474917; scored=159,275
+Test 9/68 India_135434: F1=0.6946938775510204; scored=106,085
+Test 10/68 India_136196: F1=None; scored=211,744
+Test 11/68 India_164336: F1=0.6936535162950257; scored=259,101
+Test 12/68 India_166709: F1=0.7671745228535284; scored=256,894
+Test 13/68 India_177319: F1=0.350547730829421; scored=256,490
+Test 14/68 India_179238: F1=0.6308490993345179; scored=192,482
+Test 15/68 India_180633: F1=0.9860064161861087; scored=164,555
+Test 16/68 India_207862: F1=0.8302649596800487; scored=200,115
+Test 17/68 India_244057: F1=0.12903225806451613; scored=160,537
+Test 18/68 India_25540: F1=0.8832692863931243; scored=188,625
+Test 19/68 India_265762: F1=0.6425613866153106; scored=147,296
+Test 20/68 India_273873: F1=0.40221671284818433; scored=155,608
+Test 21/68 India_285297: F1=0.8395443037974684; scored=245,042
+Test 22/68 India_287642: F1=0.8031481481481482; scored=115,377
+Test 23/68 India_324254: F1=0.9342985930883759; scored=262,144
+Test 24/68 India_373039: F1=0.8620811287477954; scored=242,783
+Test 25/68 India_383430: F1=0.9008024763614135; scored=251,271
+Test 26/68 India_391908: F1=0.9068186134852801; scored=211,832
+Test 27/68 India_399883: F1=0.9795445491723893; scored=262,119
+Test 28/68 India_44475: F1=None; scored=260,175
+Test 29/68 India_500266: F1=0.9753525699296158; scored=262,141
+Test 30/68 India_533192: F1=0.9159815344031655; scored=120,661
+Test 31/68 India_534470: F1=0.9494894486044928; scored=250,570
+Test 32/68 India_56450: F1=0.016129032258064516; scored=181,248
+Test 33/68 India_566697: F1=0.7713225434247045; scored=215,703
+Test 34/68 India_570384: F1=0.8280934713272148; scored=242,000
+Test 35/68 India_591317: F1=0.9803991431414382; scored=246,049
+Test 36/68 India_591549: F1=0.7850227554820025; scored=245,709
+Test 37/68 India_592446: F1=0.8671368445000569; scored=224,355
+Test 38/68 India_59460: F1=0.35142118863049093; scored=209,353
+Test 39/68 India_624341: F1=0.43352601156069365; scored=262,142
+Test 40/68 India_631692: F1=0.9993761696818465; scored=262,144
+Test 41/68 India_652725: F1=0.8824176875957122; scored=262,094
+Test 42/68 India_664410: F1=0.9542265042719505; scored=262,142
+Test 43/68 India_691027: F1=0.8165433759246805; scored=254,034
+Test 44/68 India_698338: F1=0.6359249329758713; scored=227,984
+Test 45/68 India_70352: F1=0.9231971247753731; scored=239,229
+Test 46/68 India_707886: F1=0.9786933073998763; scored=256,881
+Test 47/68 India_73419: F1=0.629277566539924; scored=178,934
+Test 48/68 India_747970: F1=0.7629364987899043; scored=246,517
+Test 49/68 India_747992: F1=0.9869964604753076; scored=262,087
+Test 50/68 India_764946: F1=0.8241537053979872; scored=242,502
+Test 51/68 India_769408: F1=0.6097337006427915; scored=175,907
+Test 52/68 India_772630: F1=0.8995179829440119; scored=155,332
+Test 53/68 India_773682: F1=0.9645099214486261; scored=252,793
+Test 54/68 India_774689: F1=0.8227538700836975; scored=237,116
+Test 55/68 India_79637: F1=0.6633925198337741; scored=262,144
+Test 56/68 India_80221: F1=0.9744172238428376; scored=151,793
+Test 57/68 India_804466: F1=0.972085737358799; scored=262,134
+Test 58/68 India_828067: F1=0.6950596252129472; scored=183,120
+Test 59/68 India_833266: F1=0.8016271266961608; scored=219,674
+Test 60/68 India_842775: F1=0.8188283598504289; scored=246,418
+Test 61/68 India_869358: F1=0.75038357134427; scored=262,144
+Test 62/68 India_900498: F1=0.9719509447832393; scored=261,992
+Test 63/68 India_91379: F1=0.9818831504950826; scored=262,133
+Test 64/68 India_943439: F1=0.9319199198006928; scored=250,096
+Test 65/68 India_952728: F1=0.4719438435389166; scored=188,716
+Test 66/68 India_956930: F1=0.9478261946946512; scored=237,130
+Test 67/68 India_979278: F1=0.7475632151433819; scored=81,561
+Test 68/68 India_981708: F1=0.9401294498381877; scored=219,993
+Evaluation complete: {"selected_model": "optical_rf", "selection_used_test": false, "scopes": {"all_india": {"tiles": 68, "models": {"sar_rf": {"tn": 12584271.0, "fp": 484503.0, "fn": 664925.0, "tp": 1183222.0, "pixels": 14916921.0, "precision": 0.709482678499153, "recall": 0.6402207183735926, "f1": 0.6730745601660129, "iou": 0.5072436927957473, "false_positive_rate": 0.03707333220392364, "accuracy": 0.9229446881162674}, "optical_rf": {"tn": 12882570.0, "fp": 186204.0, "fn": 111373.0, "tp": 1736774.0, "pixels": 14916921.0, "precision": 0.9031689390102227, "recall": 0.9397380186749215, "f1": 0.9210906559713613, "iou": 0.8537238657439153, "false_positive_rate": 0.014248008267646222, "accuracy": 0.9800510440458858}, "fusion_rf": {"tn": 12939057.0, "fp": 129717.0, "fn": 136415.0, "tp": 1711732.0, "pixels": 14916921.0, "precision": 0.9295571042152131, "recall": 0.9261882306980992, "f1": 0.9278696095724301, "iou": 0.8654447424089826, "false_positive_rate": 0.009925720652908988, "accuracy": 0.9821590527964853}, "mndwi_threshold": {"tn": 12338321.0, "fp": 730453.0, "fn": 245062.0, "tp": 1603085.0, "pixels": 14916921.0, "precision": 0.6869761709472912, "recall": 0.8674012402693075, "f1": 0.7667172443644129, "iou": 0.6216881253393314, "false_positive_rate": 0.05589300113384775, "accuracy": 0.9346034613979655}, "vh_threshold": {"tn": 12452164.0, "fp": 616610.0, "fn": 633643.0, "tp": 1214504.0, "pixels": 14916921.0, "precision": 0.6632596332068894, "recall": 0.6571468611533606, "f1": 0.6601890977563157, "iou": 0.49274796663525045, "false_positive_rate": 0.04718193152624722, "accuracy": 0.9161855854837604}}, "reference_valid_pixels": 14978593, "scored_pixels": 14916921, "total_pixels": 17825792, "area_km2": {"footprint": 1589.263087742672, "input_valid": 1550.3275842093526, "scored": 1330.30225087754, "predicted_water_all_inputs": 200.18532939943805, "predicted_water_scored": 171.39110656289412, "reference_water_scored": 164.7338283827064}, "selected_model_uncertainty": {"blocks": 32, "f1_95_interval": [0.8756967689831344, 0.9445362780820902], "iou_95_interval": [0.7788795347189921, 0.8949016991029168], "method": "1000 resamples of 0.25-degree spatial blocks, conditional on this one event; not cross-event uncertainty"}}, "core": {"tiles": 15, "models": {"sar_rf": {"tn": 2011766.0, "fp": 145878.0, "fn": 157061.0, "tp": 733372.0, "pixels": 3048077.0, "precision": 0.8340881433039522, "recall": 0.8236127816466821, "f1": 0.8288173644658393, "iou": 0.7076755915936432, "false_positive_rate": 0.06760985593545553, "accuracy": 0.9006130750633924}, "optical_rf": {"tn": 2081615.0, "fp": 76029.0, "fn": 29375.0, "tp": 861058.0, "pixels": 3048077.0, "precision": 0.91886665805843, "recall": 0.9670104320033063, "f1": 0.9423240238136928, "iou": 0.8909382883134567, "false_positive_rate": 0.035237045592322, "accuracy": 0.9654195087591291}, "fusion_rf": {"tn": 2104612.0, "fp": 53032.0, "fn": 37637.0, "tp": 852796.0, "pixels": 3048077.0, "precision": 0.9414546690983278, "recall": 0.9577318001466703, "f1": 0.9495234823892519, "iou": 0.9038978658455799, "false_positive_rate": 0.024578660798537665, "accuracy": 0.9702537042207267}, "mndwi_threshold": {"tn": 2010326.0, "fp": 147318.0, "fn": 73828.0, "tp": 816605.0, "pixels": 3048077.0, "precision": 0.8471682904132384, "recall": 0.9170875293256202, "f1": 0.8807424248634027, "iou": 0.7868987840050262, "false_positive_rate": 0.06827725055662565, "accuracy": 0.9274473709161547}, "vh_threshold": {"tn": 1988772.0, "fp": 168872.0, "fn": 156206.0, "tp": 734227.0, "pixels": 3048077.0, "precision": 0.8130083191322325, "recall": 0.8245729886470964, "f1": 0.8187498187933084, "iou": 0.693121433392649, "false_positive_rate": 0.07826685032377909, "accuracy": 0.8933498071078914}}, "reference_valid_pixels": 3059142, "scored_pixels": 3048077, "total_pixels": 3932160, "area_km2": {"footprint": 349.8180399200859, "input_valid": 348.0092642502898, "scored": 271.17780513038616, "predicted_water_all_inputs": 98.12198518736844, "predicted_water_scored": 83.41779711289954, "reference_water_scored": 79.26499436330984}, "selected_model_uncertainty": {"blocks": 9, "f1_95_interval": [0.8500682872637932, 0.96456789227652], "iou_95_interval": [0.7392347812439458, 0.9315607352788191], "method": "1000 resamples of 0.25-degree spatial blocks, conditional on this one event; not cross-event uncertainty"}}}, "illustrations": {"median_core": "India_1017769", "worst_core": "India_769408", "best_core": "India_180633", "selection": "All tiles shown in demo; median/worst/best explicitly labelled, not used to define study area"}}
+Finished all in 120.8s

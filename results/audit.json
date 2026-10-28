@@ -1,0 +1,30 @@
+{
+  "triplets": 446,
+  "events": {
+    "Bolivia": 15,
+    "Ghana": 53,
+    "India": 68,
+    "Mekong": 30,
+    "Nigeria": 18,
+    "Pakistan": 28,
+    "Paraguay": 67,
+    "Somalia": 26,
+    "Spain": 30,
+    "Sri-Lanka": 42,
+    "USA": 69
+  },
+  "splits": {
+    "validation": 68,
+    "test": 68,
+    "train": 310
+  },
+  "core_tiles": 15,
+  "study_bbox_wgs84": [
+    92.5,
+    26.5,
+    93.7,
+    26.95
+  ],
+  "overlap_check": "passed",
+  "manifest_sha256": "7a09097bf435cad2450940bc28700971eae04e1911be62022df11d428c5741c5"
+}

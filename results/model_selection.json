@@ -1,0 +1,5 @@
+{
+  "selected_model": "optical_rf",
+  "criterion": "highest weighted validation F1 among the three RF models",
+  "test_used_for_selection": false
+}

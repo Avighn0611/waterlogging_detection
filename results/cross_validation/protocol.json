@@ -1,0 +1,288 @@
+{
+  "design": "5 outer event-grouped folds, 2 inner event-grouped folds",
+  "excluded_events": [
+    "India"
+  ],
+  "development_tiles": 378,
+  "hyperparameters": {
+    "n_estimators": 80,
+    "max_depth": 16,
+    "min_samples_leaf": 12,
+    "max_features": "sqrt",
+    "max_samples": 0.7,
+    "n_jobs": 4,
+    "random_state": 42
+  },
+  "seed": 42,
+  "sampling_cap_per_class_per_tile": 800,
+  "threshold_grid": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "threshold_objective": "pooled inverse-sampling-weighted inner out-of-fold water F1",
+  "outer_scoring": "all jointly input-valid and reference-valid pixels",
+  "folds": [
+    {
+      "fold": 1,
+      "train_events": [
+        "Bolivia",
+        "Ghana",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka"
+      ],
+      "test_events": [
+        "USA"
+      ],
+      "train_tiles": 309,
+      "test_tiles": 69,
+      "inner": [
+        {
+          "fit_events": [
+            "Bolivia",
+            "Ghana",
+            "Mekong",
+            "Nigeria",
+            "Sri-Lanka"
+          ],
+          "tune_events": [
+            "Pakistan",
+            "Paraguay",
+            "Somalia",
+            "Spain"
+          ]
+        },
+        {
+          "fit_events": [
+            "Pakistan",
+            "Paraguay",
+            "Somalia",
+            "Spain"
+          ],
+          "tune_events": [
+            "Bolivia",
+            "Ghana",
+            "Mekong",
+            "Nigeria",
+            "Sri-Lanka"
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "train_events": [
+        "Ghana",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka",
+        "USA"
+      ],
+      "test_events": [
+        "Bolivia",
+        "Paraguay"
+      ],
+      "train_tiles": 296,
+      "test_tiles": 82,
+      "inner": [
+        {
+          "fit_events": [
+            "Ghana",
+            "Mekong",
+            "Somalia",
+            "Sri-Lanka"
+          ],
+          "tune_events": [
+            "Nigeria",
+            "Pakistan",
+            "Spain",
+            "USA"
+          ]
+        },
+        {
+          "fit_events": [
+            "Nigeria",
+            "Pakistan",
+            "Spain",
+            "USA"
+          ],
+          "tune_events": [
+            "Ghana",
+            "Mekong",
+            "Somalia",
+            "Sri-Lanka"
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "train_events": [
+        "Bolivia",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Spain",
+        "Sri-Lanka",
+        "USA"
+      ],
+      "test_events": [
+        "Ghana",
+        "Somalia"
+      ],
+      "train_tiles": 299,
+      "test_tiles": 79,
+      "inner": [
+        {
+          "fit_events": [
+            "Bolivia",
+            "Pakistan",
+            "Paraguay",
+            "Sri-Lanka"
+          ],
+          "tune_events": [
+            "Mekong",
+            "Nigeria",
+            "Spain",
+            "USA"
+          ]
+        },
+        {
+          "fit_events": [
+            "Mekong",
+            "Nigeria",
+            "Spain",
+            "USA"
+          ],
+          "tune_events": [
+            "Bolivia",
+            "Pakistan",
+            "Paraguay",
+            "Sri-Lanka"
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "train_events": [
+        "Bolivia",
+        "Ghana",
+        "Mekong",
+        "Nigeria",
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "USA"
+      ],
+      "test_events": [
+        "Pakistan",
+        "Sri-Lanka"
+      ],
+      "train_tiles": 308,
+      "test_tiles": 70,
+      "inner": [
+        {
+          "fit_events": [
+            "Bolivia",
+            "Ghana",
+            "Paraguay",
+            "Somalia"
+          ],
+          "tune_events": [
+            "Mekong",
+            "Nigeria",
+            "Spain",
+            "USA"
+          ]
+        },
+        {
+          "fit_events": [
+            "Mekong",
+            "Nigeria",
+            "Spain",
+            "USA"
+          ],
+          "tune_events": [
+            "Bolivia",
+            "Ghana",
+            "Paraguay",
+            "Somalia"
+          ]
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "train_events": [
+        "Bolivia",
+        "Ghana",
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Sri-Lanka",
+        "USA"
+      ],
+      "test_events": [
+        "Mekong",
+        "Nigeria",
+        "Spain"
+      ],
+      "train_tiles": 300,
+      "test_tiles": 78,
+      "inner": [
+        {
+          "fit_events": [
+            "Ghana",
+            "Paraguay",
+            "Somalia"
+          ],
+          "tune_events": [
+            "Bolivia",
+            "Pakistan",
+            "Sri-Lanka",
+            "USA"
+          ]
+        },
+        {
+          "fit_events": [
+            "Bolivia",
+            "Pakistan",
+            "Sri-Lanka",
+            "USA"
+          ],
+          "tune_events": [
+            "Ghana",
+            "Paraguay",
+            "Somalia"
+          ]
+        }
+      ]
+    }
+  ],
+  "manifest_sha256": "47b3ce00e8c13fd3022a66f2f1008cc5b5d866539ef1047e9b97b9b981ed5652",
+  "script_sha256": "6c3def792caa574e8af0cfedfecdc715b62b9728fdde20f1eac8c6bf9910807a"
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "fold": 1,
+    "train_events": [
+      "Bolivia",
+      "Ghana",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka"
+    ],
+    "test_events": [
+      "USA"
+    ],
+    "train_tiles": 309,
+    "test_tiles": 69,
+    "inner": [
+      {
+        "fit_events": [
+          "Bolivia",
+          "Ghana",
+          "Mekong",
+          "Nigeria",
+          "Sri-Lanka"
+        ],
+        "tune_events": [
+          "Pakistan",
+          "Paraguay",
+          "Somalia",
+          "Spain"
+        ]
+      },
+      {
+        "fit_events": [
+          "Pakistan",
+          "Paraguay",
+          "Somalia",
+          "Spain"
+        ],
+        "tune_events": [
+          "Bolivia",
+          "Ghana",
+          "Mekong",
+          "Nigeria",
+          "Sri-Lanka"
+        ]
+      }
+    ],
+    "selected_model": "optical_rf",
+    "selections": {
+      "sar_rf": {
+        "threshold": 0.25,
+        "inner_f1": 0.5716722667406835
+      },
+      "optical_rf": {
+        "threshold": 0.55,
+        "inner_f1": 0.9266936642328079
+      },
+      "fusion_rf": {
+        "threshold": 0.55,
+        "inner_f1": 0.9262885611096087
+      },
+      "mndwi_threshold": {
+        "threshold": 0.14
+      },
+      "vh_threshold": {
+        "threshold": -23.25
+      }
+    },
+    "models": {
+      "sar_rf": {
+        "tn": 15564679.0,
+        "fp": 1226837.0,
+        "fn": 184678.0,
+        "tp": 619940.0,
+        "pixels": 17596134.0,
+        "precision": 0.33568752480673086,
+        "recall": 0.7704774190982553,
+        "f1": 0.4676330761731089,
+        "iou": 0.30517043203024435,
+        "false_positive_rate": 0.0730629086736421,
+        "accuracy": 0.9197826636237255
+      },
+      "optical_rf": {
+        "tn": 16784271.0,
+        "fp": 7245.0,
+        "fn": 116709.0,
+        "tp": 687909.0,
+        "pixels": 17596134.0,
+        "precision": 0.98957784893707,
+        "recall": 0.8549510450922052,
+        "f1": 0.9173514374184876,
+        "iou": 0.8473215308494167,
+        "false_positive_rate": 0.000431467891285099,
+        "accuracy": 0.992955611726985
+      },
+      "fusion_rf": {
+        "tn": 16784365.0,
+        "fp": 7151.0,
+        "fn": 114598.0,
+        "tp": 690020.0,
+        "pixels": 17596134.0,
+        "precision": 0.9897428321028844,
+        "recall": 0.8575746503309645,
+        "f1": 0.9189306886653185,
+        "iou": 0.8500201411978038,
+        "false_positive_rate": 0.00042586982616697625,
+        "accuracy": 0.9930809233437299
+      },
+      "mndwi_threshold": {
+        "tn": 16745287.0,
+        "fp": 46229.0,
+        "fn": 133776.0,
+        "tp": 670842.0,
+        "pixels": 17596134.0,
+        "precision": 0.9355307912326674,
+        "recall": 0.8337397373660544,
+        "f1": 0.8817071030939962,
+        "iou": 0.7884402248582882,
+        "false_positive_rate": 0.00275311651431592,
+        "accuracy": 0.989770196112396
+      },
+      "vh_threshold": {
+        "tn": 16185982.0,
+        "fp": 605534.0,
+        "fn": 233875.0,
+        "tp": 570743.0,
+        "pixels": 17596134.0,
+        "precision": 0.485211391534477,
+        "recall": 0.7093341187992315,
+        "f1": 0.5762476052491424,
+        "iou": 0.4047386381042611,
+        "false_positive_rate": 0.03606190173656744,
+        "accuracy": 0.9522958281631636
+      }
+    },
+    "nested_selected": {
+      "tn": 16784271.0,
+      "fp": 7245.0,
+      "fn": 116709.0,
+      "tp": 687909.0,
+      "pixels": 17596134.0,
+      "precision": 0.98957784893707,
+      "recall": 0.8549510450922052,
+      "f1": 0.9173514374184876,
+      "iou": 0.8473215308494167,
+      "false_positive_rate": 0.000431467891285099,
+      "accuracy": 0.992955611726985
+    }
+  },
+  {
+    "fold": 2,
+    "train_events": [
+      "Ghana",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "test_events": [
+      "Bolivia",
+      "Paraguay"
+    ],
+    "train_tiles": 296,
+    "test_tiles": 82,
+    "inner": [
+      {
+        "fit_events": [
+          "Ghana",
+          "Mekong",
+          "Somalia",
+          "Sri-Lanka"
+        ],
+        "tune_events": [
+          "Nigeria",
+          "Pakistan",
+          "Spain",
+          "USA"
+        ]
+      },
+      {
+        "fit_events": [
+          "Nigeria",
+          "Pakistan",
+          "Spain",
+          "USA"
+        ],
+        "tune_events": [
+          "Ghana",
+          "Mekong",
+          "Somalia",
+          "Sri-Lanka"
+        ]
+      }
+    ],
+    "selected_model": "fusion_rf",
+    "selections": {
+      "sar_rf": {
+        "threshold": 0.45,
+        "inner_f1": 0.6161801570632297
+      },
+      "optical_rf": {
+        "threshold": 0.55,
+        "inner_f1": 0.9332742968747866
+      },
+      "fusion_rf": {
+        "threshold": 0.5,
+        "inner_f1": 0.9351537391242539
+      },
+      "mndwi_threshold": {
+        "threshold": 0.14
+      },
+      "vh_threshold": {
+        "threshold": -23.5
+      }
+    },
+    "models": {
+      "sar_rf": {
+        "tn": 17398232.0,
+        "fp": 226771.0,
+        "fn": 818811.0,
+        "tp": 979062.0,
+        "pixels": 19422876.0,
+        "precision": 0.8119383032310444,
+        "recall": 0.5445668298038849,
+        "f1": 0.6519026828857418,
+        "iou": 0.48357242063296063,
+        "false_positive_rate": 0.012866437526280137,
+        "accuracy": 0.9461674985723021
+      },
+      "optical_rf": {
+        "tn": 17591949.0,
+        "fp": 33054.0,
+        "fn": 341107.0,
+        "tp": 1456766.0,
+        "pixels": 19422876.0,
+        "precision": 0.9778134271254245,
+        "recall": 0.8102719157582321,
+        "f1": 0.8861934493275376,
+        "iou": 0.7956439552204976,
+        "false_positive_rate": 0.0018754039361014577,
+        "accuracy": 0.9807360660697211
+      },
+      "fusion_rf": {
+        "tn": 17579035.0,
+        "fp": 45968.0,
+        "fn": 293026.0,
+        "tp": 1504847.0,
+        "pixels": 19422876.0,
+        "precision": 0.9703588113346853,
+        "recall": 0.8370151840536011,
+        "f1": 0.8987681145571041,
+        "iou": 0.8161479216483417,
+        "false_positive_rate": 0.002608113031243172,
+        "accuracy": 0.9825466630173616
+      },
+      "mndwi_threshold": {
+        "tn": 17005615.0,
+        "fp": 619388.0,
+        "fn": 198128.0,
+        "tp": 1599745.0,
+        "pixels": 19422876.0,
+        "precision": 0.7208873916074431,
+        "recall": 0.8897986676478261,
+        "f1": 0.7964862387559292,
+        "iou": 0.661800690947316,
+        "false_positive_rate": 0.035142575578568695,
+        "accuracy": 0.9579096319206281
+      },
+      "vh_threshold": {
+        "tn": 17127578.0,
+        "fp": 497425.0,
+        "fn": 647660.0,
+        "tp": 1150213.0,
+        "pixels": 19422876.0,
+        "precision": 0.6980981259232915,
+        "recall": 0.6397632090809529,
+        "f1": 0.6676588755630152,
+        "iou": 0.5011170662807183,
+        "false_positive_rate": 0.028222690231598825,
+        "accuracy": 0.941044518844686
+      }
+    },
+    "nested_selected": {
+      "tn": 17579035.0,
+      "fp": 45968.0,
+      "fn": 293026.0,
+      "tp": 1504847.0,
+      "pixels": 19422876.0,
+      "precision": 0.9703588113346853,
+      "recall": 0.8370151840536011,
+      "f1": 0.8987681145571041,
+      "iou": 0.8161479216483417,
+      "false_positive_rate": 0.002608113031243172,
+      "accuracy": 0.9825466630173616
+    }
+  },
+  {
+    "fold": 3,
+    "train_events": [
+      "Bolivia",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "test_events": [
+      "Ghana",
+      "Somalia"
+    ],
+    "train_tiles": 299,
+    "test_tiles": 79,
+    "inner": [
+      {
+        "fit_events": [
+          "Bolivia",
+          "Pakistan",
+          "Paraguay",
+          "Sri-Lanka"
+        ],
+        "tune_events": [
+          "Mekong",
+          "Nigeria",
+          "Spain",
+          "USA"
+        ]
+      },
+      {
+        "fit_events": [
+          "Mekong",
+          "Nigeria",
+          "Spain",
+          "USA"
+        ],
+        "tune_events": [
+          "Bolivia",
+          "Pakistan",
+          "Paraguay",
+          "Sri-Lanka"
+        ]
+      }
+    ],
+    "selected_model": "fusion_rf",
+    "selections": {
+      "sar_rf": {
+        "threshold": 0.3,
+        "inner_f1": 0.6860291926674773
+      },
+      "optical_rf": {
+        "threshold": 0.5,
+        "inner_f1": 0.9341389812665295
+      },
+      "fusion_rf": {
+        "threshold": 0.55,
+        "inner_f1": 0.9392099734805414
+      },
+      "mndwi_threshold": {
+        "threshold": 0.14
+      },
+      "vh_threshold": {
+        "threshold": -23.5
+      }
+    },
+    "models": {
+      "sar_rf": {
+        "tn": 12958131.0,
+        "fp": 676623.0,
+        "fn": 518070.0,
+        "tp": 409507.0,
+        "pixels": 14562331.0,
+        "precision": 0.3770331359966118,
+        "recall": 0.44148032993487335,
+        "f1": 0.406719547580656,
+        "iou": 0.25527178656027927,
+        "false_positive_rate": 0.04962487772056613,
+        "accuracy": 0.9179600436221371
+      },
+      "optical_rf": {
+        "tn": 13521316.0,
+        "fp": 113438.0,
+        "fn": 157863.0,
+        "tp": 769714.0,
+        "pixels": 14562331.0,
+        "precision": 0.8715532547058717,
+        "recall": 0.8298114334443394,
+        "f1": 0.8501702905293945,
+        "iou": 0.7393880011335091,
+        "false_positive_rate": 0.008319768732167812,
+        "accuracy": 0.9813696722042645
+      },
+      "fusion_rf": {
+        "tn": 13527522.0,
+        "fp": 107232.0,
+        "fn": 164252.0,
+        "tp": 763325.0,
+        "pixels": 14562331.0,
+        "precision": 0.8768236887418055,
+        "recall": 0.8229235955613389,
+        "f1": 0.8490190386255975,
+        "iou": 0.7376482036781667,
+        "false_positive_rate": 0.00786460833836826,
+        "accuracy": 0.9813571055348214
+      },
+      "mndwi_threshold": {
+        "tn": 13477816.0,
+        "fp": 156938.0,
+        "fn": 207358.0,
+        "tp": 720219.0,
+        "pixels": 14562331.0,
+        "precision": 0.8210833408386412,
+        "recall": 0.7764519818839838,
+        "f1": 0.7981442140503808,
+        "iou": 0.6640931660696255,
+        "false_positive_rate": 0.011510145324220738,
+        "accuracy": 0.9749836753470307
+      },
+      "vh_threshold": {
+        "tn": 13042246.0,
+        "fp": 592508.0,
+        "fn": 560430.0,
+        "tp": 367147.0,
+        "pixels": 14562331.0,
+        "precision": 0.38258228217432305,
+        "recall": 0.3958129621583976,
+        "f1": 0.3890851787167661,
+        "iou": 0.2415305723035225,
+        "false_positive_rate": 0.04345571617940448,
+        "accuracy": 0.9208273730352647
+      }
+    },
+    "nested_selected": {
+      "tn": 13527522.0,
+      "fp": 107232.0,
+      "fn": 164252.0,
+      "tp": 763325.0,
+      "pixels": 14562331.0,
+      "precision": 0.8768236887418055,
+      "recall": 0.8229235955613389,
+      "f1": 0.8490190386255975,
+      "iou": 0.7376482036781667,
+      "false_positive_rate": 0.00786460833836826,
+      "accuracy": 0.9813571055348214
+    }
+  },
+  {
+    "fold": 4,
+    "train_events": [
+      "Bolivia",
+      "Ghana",
+      "Mekong",
+      "Nigeria",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "USA"
+    ],
+    "test_events": [
+      "Pakistan",
+      "Sri-Lanka"
+    ],
+    "train_tiles": 308,
+    "test_tiles": 70,
+    "inner": [
+      {
+        "fit_events": [
+          "Bolivia",
+          "Ghana",
+          "Paraguay",
+          "Somalia"
+        ],
+        "tune_events": [
+          "Mekong",
+          "Nigeria",
+          "Spain",
+          "USA"
+        ]
+      },
+      {
+        "fit_events": [
+          "Mekong",
+          "Nigeria",
+          "Spain",
+          "USA"
+        ],
+        "tune_events": [
+          "Bolivia",
+          "Ghana",
+          "Paraguay",
+          "Somalia"
+        ]
+      }
+    ],
+    "selected_model": "fusion_rf",
+    "selections": {
+      "sar_rf": {
+        "threshold": 0.35,
+        "inner_f1": 0.6886959995305333
+      },
+      "optical_rf": {
+        "threshold": 0.5,
+        "inner_f1": 0.9247903798873696
+      },
+      "fusion_rf": {
+        "threshold": 0.5,
+        "inner_f1": 0.928613794620332
+      },
+      "mndwi_threshold": {
+        "threshold": 0.14
+      },
+      "vh_threshold": {
+        "threshold": -23.5
+      }
+    },
+    "models": {
+      "sar_rf": {
+        "tn": 13249338.0,
+        "fp": 489290.0,
+        "fn": 866794.0,
+        "tp": 710303.0,
+        "pixels": 15315725.0,
+        "precision": 0.592119994031309,
+        "recall": 0.45038637445889507,
+        "f1": 0.511618509808441,
+        "iou": 0.34374151598901853,
+        "false_positive_rate": 0.035614182143952074,
+        "accuracy": 0.9114580602615939
+      },
+      "optical_rf": {
+        "tn": 13582049.0,
+        "fp": 156579.0,
+        "fn": 101331.0,
+        "tp": 1475766.0,
+        "pixels": 15315725.0,
+        "precision": 0.9040772630785772,
+        "recall": 0.935748403554125,
+        "f1": 0.9196402365270973,
+        "iou": 0.8512351788915576,
+        "false_positive_rate": 0.011396989568390671,
+        "accuracy": 0.9831604445757547
+      },
+      "fusion_rf": {
+        "tn": 13612032.0,
+        "fp": 126596.0,
+        "fn": 111142.0,
+        "tp": 1465955.0,
+        "pixels": 15315725.0,
+        "precision": 0.9205074123214892,
+        "recall": 0.9295274799203853,
+        "f1": 0.9249954569087798,
+        "iou": 0.8604572537423115,
+        "false_positive_rate": 0.009214602797309892,
+        "accuracy": 0.9844775222851024
+      },
+      "mndwi_threshold": {
+        "tn": 13551669.0,
+        "fp": 186959.0,
+        "fn": 228511.0,
+        "tp": 1348586.0,
+        "pixels": 15315725.0,
+        "precision": 0.8782458345408308,
+        "recall": 0.8551065660514223,
+        "f1": 0.8665217522606198,
+        "iou": 0.7644802659326008,
+        "false_positive_rate": 0.013608272965830358,
+        "accuracy": 0.9728729785889992
+      },
+      "vh_threshold": {
+        "tn": 13014474.0,
+        "fp": 724154.0,
+        "fn": 617817.0,
+        "tp": 959280.0,
+        "pixels": 15315725.0,
+        "precision": 0.5698352296555731,
+        "recall": 0.6082568161628612,
+        "f1": 0.5884194936346258,
+        "iou": 0.41685152988526675,
+        "false_positive_rate": 0.05270933895291437,
+        "accuracy": 0.9123795314945914
+      }
+    },
+    "nested_selected": {
+      "tn": 13612032.0,
+      "fp": 126596.0,
+      "fn": 111142.0,
+      "tp": 1465955.0,
+      "pixels": 15315725.0,
+      "precision": 0.9205074123214892,
+      "recall": 0.9295274799203853,
+      "f1": 0.9249954569087798,
+      "iou": 0.8604572537423115,
+      "false_positive_rate": 0.009214602797309892,
+      "accuracy": 0.9844775222851024
+    }
+  },
+  {
+    "fold": 5,
+    "train_events": [
+      "Bolivia",
+      "Ghana",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "test_events": [
+      "Mekong",
+      "Nigeria",
+      "Spain"
+    ],
+    "train_tiles": 300,
+    "test_tiles": 78,
+    "inner": [
+      {
+        "fit_events": [
+          "Ghana",
+          "Paraguay",
+          "Somalia"
+        ],
+        "tune_events": [
+          "Bolivia",
+          "Pakistan",
+          "Sri-Lanka",
+          "USA"
+        ]
+      },
+      {
+        "fit_events": [
+          "Bolivia",
+          "Pakistan",
+          "Sri-Lanka",
+          "USA"
+        ],
+        "tune_events": [
+          "Ghana",
+          "Paraguay",
+          "Somalia"
+        ]
+      }
+    ],
+    "selected_model": "fusion_rf",
+    "selections": {
+      "sar_rf": {
+        "threshold": 0.25,
+        "inner_f1": 0.5651981132605991
+      },
+      "optical_rf": {
+        "threshold": 0.45,
+        "inner_f1": 0.8950706586776577
+      },
+      "fusion_rf": {
+        "threshold": 0.45,
+        "inner_f1": 0.8962264257485566
+      },
+      "mndwi_threshold": {
+        "threshold": 0.14
+      },
+      "vh_threshold": {
+        "threshold": -23.5
+      }
+    },
+    "models": {
+      "sar_rf": {
+        "tn": 14775180.0,
+        "fp": 419296.0,
+        "fn": 907390.0,
+        "tp": 2776368.0,
+        "pixels": 18878234.0,
+        "precision": 0.8687922134492237,
+        "recall": 0.7536781732133326,
+        "f1": 0.8071515310443232,
+        "iou": 0.6766588984692865,
+        "false_positive_rate": 0.027595291867913048,
+        "accuracy": 0.9297240409245907
+      },
+      "optical_rf": {
+        "tn": 15040833.0,
+        "fp": 153643.0,
+        "fn": 69337.0,
+        "tp": 3614421.0,
+        "pixels": 18878234.0,
+        "precision": 0.9592249494700726,
+        "recall": 0.9811776452199086,
+        "f1": 0.9700771167105172,
+        "iou": 0.941892963492739,
+        "false_positive_rate": 0.010111766934246367,
+        "accuracy": 0.9881885138196719
+      },
+      "fusion_rf": {
+        "tn": 15044199.0,
+        "fp": 150277.0,
+        "fn": 70990.0,
+        "tp": 3612768.0,
+        "pixels": 18878234.0,
+        "precision": 0.9600650536998627,
+        "recall": 0.9807289186748966,
+        "f1": 0.9702869808695087,
+        "iou": 0.942288737583251,
+        "false_positive_rate": 0.009890239057931316,
+        "accuracy": 0.9882792532394714
+      },
+      "mndwi_threshold": {
+        "tn": 14822708.0,
+        "fp": 371768.0,
+        "fn": 147836.0,
+        "tp": 3535922.0,
+        "pixels": 18878234.0,
+        "precision": 0.9048624635014548,
+        "recall": 0.9598681563772647,
+        "f1": 0.9315540329065022,
+        "iou": 0.8718775320390006,
+        "false_positive_rate": 0.024467312989273206,
+        "accuracy": 0.9724760271538111
+      },
+      "vh_threshold": {
+        "tn": 14826776.0,
+        "fp": 367700.0,
+        "fn": 1007467.0,
+        "tp": 2676291.0,
+        "pixels": 18878234.0,
+        "precision": 0.8792046362817761,
+        "recall": 0.7265110791751249,
+        "f1": 0.7955977549102976,
+        "iou": 0.6605747856697515,
+        "false_positive_rate": 0.024199584112015445,
+        "accuracy": 0.9271559511339885
+      }
+    },
+    "nested_selected": {
+      "tn": 15044199.0,
+      "fp": 150277.0,
+      "fn": 70990.0,
+      "tp": 3612768.0,
+      "pixels": 18878234.0,
+      "precision": 0.9600650536998627,
+      "recall": 0.9807289186748966,
+      "f1": 0.9702869808695087,
+      "iou": 0.942288737583251,
+      "false_positive_rate": 0.009890239057931316,
+      "accuracy": 0.9882792532394714
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "training_rows": 455085,
+  "training_sample_water": 207885,
+  "validation_rows": 118315,
+  "training_represented_pixels": 73780613.0,
+  "validation_represented_pixels": 11994687.0,
+  "weights": "inverse class sampling probability within each tile"
+}

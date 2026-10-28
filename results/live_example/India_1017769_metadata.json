@@ -1,0 +1,8 @@
+{
+  "model": "optical_rf",
+  "threshold": 0.25,
+  "input_valid_pixels": 262144,
+  "predicted_water_km2": 13.687593975683358,
+  "reference_labels_used": false,
+  "product": "surface-water estimate; no persistence or crop-damage claim"
+}
