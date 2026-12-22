@@ -1,0 +1,15 @@
+measure,class,area_km2
+how often wet,never wet,11302.5
+how often wet,wet in under 5% of steps,284.0
+how often wet,wet in 5-10% of steps,37.6
+how often wet,wet in 10-25% of steps,29.9
+how often wet,wet in over 25% of steps,8.7
+usual stay once wet,dries within ~12 days,266.1
+usual stay once wet,stays ~24-35 days,36.2
+usual stay once wet,stays ~36-59 days,32.4
+usual stay once wet,stays 60+ days,25.5
+longest stay,wet 1 month or more in a row,81.6
+longest stay,wet 2 months or more,51.7
+longest stay,wet 3 months or more,25.0
+longest stay,wet 6 months or more,2.8
+district,total area,11662.7

@@ -8,3 +8,4 @@ results/cache/
 results/models/
 results/predictions/
 tmp/
+private/
