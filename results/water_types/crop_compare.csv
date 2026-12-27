@@ -1,0 +1,7 @@
+crop,squares_compared,long_wet_km2,quick_dry_km2,ndvi_long_wet,ndvi_quick_dry,difference,share_of_squares_long_wet_worse
+summer crop 2023 (Aug-Oct),92,48.35,23.7,0.198,0.511,-0.251,0.95
+winter crop 2024 (Jan-Mar),92,48.35,23.7,0.722,0.772,-0.034,0.62
+summer crop 2024 (Aug-Oct),21,2.7,5.41,0.245,0.497,-0.122,0.71
+winter crop 2025 (Jan-Mar),21,2.7,5.41,0.659,0.746,-0.011,0.52
+summer crop 2025 (Aug-Oct),103,39.61,18.09,0.216,0.543,-0.377,0.98
+winter crop 2026 (Jan-Mar),103,39.61,18.09,0.726,0.804,-0.042,0.68
