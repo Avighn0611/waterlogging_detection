@@ -26,7 +26,7 @@ The 30-day rule is a suggestion, not settled. Change it with
   the same thing happened in 2 of 3 years. About 2.5 km² fits both.
 - The oval patches east of Suratgarh are counted as waterlogging, but they may be
   low spots where Ghaggar flood water is held on purpose. The satellite alone
-  cannot tell. About 20 km² of the waterlogging land was also often wet in 1984-2021.
+  cannot tell. About 18 km² of the waterlogging land was also often wet in 1984-2021.
 - Canal and river bed water (scripts/water_channels.py): anything within 60 m of an
   OpenStreetMap canal line, or of a Ghaggar / river line, is counted as channel,
   not waterlogging. That took out about 14 km² at 30 m (about 3 km² on canals,
