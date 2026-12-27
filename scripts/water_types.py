@@ -4,9 +4,10 @@ Uses the 92 twelve-day water maps (results/ganganagar_perdate_2023_2025/steps)
 and the layers from scripts/water_types_layers.py. Everything is on the 100 m grid.
 
 Types, checked in this order (the first one that fits wins):
-  1 ponds / canals  water most of the time: JRC says water in more than 50 % of
-                    1984-2021, or ESA land cover says open water, or wet in more
-                    than 60 % of our steps
+  1 ponds, canals,  water most of the time: JRC says water in more than 50 % of
+    river bed       1984-2021, or ESA land cover says open water, or wet in more
+                    than 60 % of our steps; or on a canal or river line from
+                    OpenStreetMap (scripts/water_channels.py)
   2 2025 flood      first wet on or after 30 Aug 2025 (when the Ghaggar rose)
                     and never wet before that in 2023-2025 (the short, cloudy
                     last step, 28-31 Dec 2025, is left out of this test)
@@ -42,6 +43,8 @@ from datetime import date
 import numpy as np
 import rasterio
 
+from water_channels import channel
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 STEPS = os.path.join(ROOT, "results", "ganganagar_perdate_2023_2025", "steps")
 OUT = os.path.join(ROOT, "results", "water_types")
@@ -54,7 +57,7 @@ PERMANENT_JRC = 50
 PERMANENT_SHARE = 0.6
 RICE_GREEN = 600            # NDVI x 1000
 SQUARE = 20                 # 20 pixels of 100 m = 2 km
-NAMES = {1: "ponds / canals", 2: "2025 flood", 3: "rice fields",
+NAMES = {1: "ponds, canals, river bed", 2: "2025 flood", 3: "rice fields",
          4: "waterlogging", 5: "short wet (rain puddles)"}
 COLOURS = {0: "#e8e6df", 1: "#1f4e9c", 2: "#d9480f", 3: "#2f9e44", 4: "#7b2cbf",
            5: "#a5c8e4"}
@@ -92,7 +95,8 @@ def main():
     d = np.array(dates)
 
     # 1 ponds / canals
-    permanent = ever & ((jrc > PERMANENT_JRC) | (cover == 80) | (share > PERMANENT_SHARE))
+    permanent = ever & ((jrc > PERMANENT_JRC) | (cover == 80) | (share > PERMANENT_SHARE)
+                        | channel(prof["transform"], cover.shape))
     # 2 2025 flood
     i_flood = dates.index(FLOOD_START)
     # the last step (28-31 Dec 2025) is only 4 days and half cloudy: not used here

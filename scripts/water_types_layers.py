@@ -9,6 +9,7 @@ All on the same 100 m grid as the 12-day step maps
                        rice, cotton, guar), NDVI x 1000
   ndvi_rabi_YYYY.tif   crop greenness at its high point, mid Jan-Mar (winter
                        crop: wheat, mustard), NDVI x 1000
+  worldcover_30m.tif   land cover at 30 m, 0 = outside
 
 Run:  .venv-ee/bin/python scripts/water_types_layers.py
 """
@@ -82,6 +83,36 @@ def main():
         url = img.getDownloadURL({"region": region.bounds(), "scale": 100,
                                   "crs": "EPSG:32643", "format": "GEO_TIFF"})
         fetch(url, path)
+        print("saved", path, flush=True)
+
+    # Land cover at 30 m too (10 m classes sampled at 30 m), for
+    # telling river channel from farmland beside it. Byte, 0 = outside.
+    path = os.path.join(OUT, "worldcover_30m.tif")
+    if not os.path.exists(path):
+        wc = ee.Image(ee.ImageCollection("ESA/WorldCover/v200").first()).select("Map")
+        import rasterio
+        from rasterio.merge import merge
+        img = wc.unmask(0).clip(region).unmask(0, False).toByte()
+        b = region.bounds().coordinates().get(0).getInfo()
+        x0, y0 = b[0]
+        x1, y1 = b[2]
+        parts = []
+        for i, (ya, yb) in enumerate([(y0, (y0 + y1) / 2), ((y0 + y1) / 2, y1)]):
+            p = os.path.join(OUT, f"wc_part_{i}.tif")      # one file may not pass 48 MB
+            url = img.getDownloadURL({"region": ee.Geometry.Rectangle([x0, ya, x1, yb]),
+                                      "scale": 30, "crs": "EPSG:32643", "format": "GEO_TIFF"})
+            fetch(url, p)
+            parts.append(p)
+        srcs = [rasterio.open(p) for p in parts]
+        mosaic, tr = merge(srcs, nodata=0)
+        prof = srcs[0].profile
+        prof.update(height=mosaic.shape[1], width=mosaic.shape[2], transform=tr, nodata=0,
+                    compress="deflate")
+        with rasterio.open(path, "w", **prof) as dst:
+            dst.write(mosaic)
+        for s_, p in zip(srcs, parts):
+            s_.close()
+            os.remove(p)
         print("saved", path, flush=True)
 
 

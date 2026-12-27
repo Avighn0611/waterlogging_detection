@@ -2,7 +2,8 @@
 
 1 = waterlogging: wet RISK_MIN_DAYS days or more in a row at 30 m (from the
     Earth Engine asset ganganagar/wet_summary_30m, band longest_steps), and not
-    called ponds / canals, 2025 flood or rice fields by scripts/water_types.py
+    called ponds / canals, 2025 flood or rice fields by scripts/water_types.py,
+    and more than 60 m from an OpenStreetMap canal or river line
 0 = not waterlogging, 255 = outside the district
 
 Run scripts/water_types.py first. Then:
@@ -22,6 +23,7 @@ from rasterio.warp import Resampling, reproject
 from water_perdate_ganganagar import ASSETS
 from water_types import OUT, RISK_MIN_DAYS, STEP_DAYS
 from water_types_layers import connect_any
+from water_channels import NEAR_M, channel
 
 D = os.path.join(OUT, "30m")
 GRID = os.path.join(OUT, "..", "ganganagar_perdate_2023_2025", "30m", "wet_share_30m.tif")
@@ -79,6 +81,8 @@ def main():
                   src_nodata=255, dst_nodata=255, resampling=Resampling.nearest)
     need = math.ceil(RISK_MIN_DAYS / STEP_DAYS)
     other = np.isin(types, [1, 2, 3])        # ponds / canals, 2025 flood, rice
+    bed = channel(tr, shape)                 # within 60 m of a canal or river line
+    other |= bed
     logged = (longest != 255) & (longest >= need) & ~other
     out = np.where(inside, logged.astype(np.uint8), 255).astype(np.uint8)
     prof.update(dtype="uint8", nodata=255, compress="deflate")
@@ -86,6 +90,8 @@ def main():
         dst.write(out, 1)
     long_all = ((longest != 255) & (longest >= need) & inside).sum() * 0.0009
     print(f"wet {RISK_MIN_DAYS}+ days in a row at 30 m: {long_all:.1f} km2")
+    print(f"of that, canal or river bed (within {NEAR_M} m of the lines): "
+          f"{((longest != 255) & (longest >= need) & inside & bed).sum() * 0.0009:.1f} km2")
     print(f"of which real waterlogging (not ponds, flood, rice): {logged.sum() * 0.0009:.1f} km2")
 
 

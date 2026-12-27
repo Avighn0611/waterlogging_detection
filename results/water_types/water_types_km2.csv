@@ -1,6 +1,6 @@
 type,km2,on_farmland_km2,wet_30_days_or_more_km2
-ponds / canals,6.1,0.1,4.8
-2025 flood,17.8,15.7,3.5
-rice fields,38.1,37.8,2.4
-waterlogging,70.8,61.1,70.8
-short wet (rain puddles),227.3,198.4,0.0
+"ponds, canals, river bed",21.8,13.4,12.9
+2025 flood,16.4,14.4,3.0
+rice fields,37.4,37.2,2.4
+waterlogging,63.3,54.5,63.3
+short wet (rain puddles),221.3,193.6,0.0
