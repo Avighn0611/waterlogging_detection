@@ -1,0 +1,15 @@
+cause,score_drop_when_shuffled,min_over_folds,max_over_folds,median_on_long_wet_land,median_on_other_land,auc_alone
+Distance to river (Ghaggar),0.179,0.086,0.233,930.0,19818.377,0.937
+Lower/higher than land within 5 km,0.053,0.026,0.101,-2.794,-0.272,0.866
+Height above sea,0.01,0.005,0.013,170.278,168.978,0.506
+Height above nearest natural drain,0.005,0.003,0.01,0.533,0.7,0.6
+Slope,0.004,0.001,0.008,0.199,0.246,0.58
+Lower/higher than land within 1 km,0.004,0.002,0.005,-0.561,-0.139,0.706
+Depth of groundwater (2022),0.003,-0.006,0.01,14.774,13.999,0.53
+"Sand, top soil",0.002,0.0,0.01,54.817,53.444,0.633
+"Sand, 30-60 cm",0.002,-0.002,0.006,55.308,54.011,0.588
+"Clay, 30-60 cm",0.001,-0.002,0.003,24.425,24.232,0.516
+Distance to canal,0.001,-0.006,0.005,3102.209,2094.421,0.538
+Monsoon rain,0.0,-0.003,0.002,271.224,268.633,0.505
+"Clay, top soil",-0.0,-0.009,0.004,23.881,24.211,0.512
+Yearly rain,-0.002,-0.015,0.002,371.537,358.833,0.539

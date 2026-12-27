@@ -1,0 +1,6 @@
+class,area_km2,long_wet_km2,share_of_all_long_wet_pct,long_wet_inside_class_pct
+very low,4543,0.8,1.1,0.02
+low,3407,0.9,1.2,0.03
+medium,1704,1.7,2.4,0.1
+high,1136,9.6,13.5,0.84
+very high,568,58.2,81.8,10.25

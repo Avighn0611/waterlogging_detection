@@ -1,0 +1,16 @@
+{
+ "rule": "results/water_types/30m/waterlogging_30m.tif",
+ "long_wet_km2": 71.1,
+ "squares": 162,
+ "auc_all_held_out": 0.962,
+ "auc_per_fold": [
+  0.835,
+  0.985,
+  0.968,
+  0.977,
+  0.92
+ ],
+ "average_precision": 0.291,
+ "wet_share_of_district": 0.0063,
+ "note": "scores are held-out; the map uses a model trained on all squares"
+}

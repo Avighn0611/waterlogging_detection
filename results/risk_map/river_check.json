@@ -1,0 +1,25 @@
+{
+ "long_wet_km2_by_distance_to_river": {
+  "0-1 km": 36.8,
+  "1-2 km": 11.9,
+  "2-5 km": 14.6,
+  "5-10 km": 2.6,
+  "10-99 km": 5.2
+ },
+ "whole district": {
+  "land_km2": 11357,
+  "long_wet_km2": 71.1,
+  "auc_all_causes": 0.961,
+  "auc_river_distance_only": 0.937,
+  "long_wet_caught_in_top5pct_all_causes": 82.2,
+  "long_wet_caught_in_top5pct_river_only": 69.3
+ },
+ "over 5 km from the river": {
+  "land_km2": 10005,
+  "long_wet_km2": 7.8,
+  "auc_all_causes": 0.854,
+  "auc_river_distance_only": 0.727,
+  "long_wet_caught_in_top5pct_all_causes": 43.4,
+  "long_wet_caught_in_top5pct_river_only": 22.6
+ }
+}

@@ -1,0 +1,138 @@
+place,lat,lon,well_type,depth_to_water_m
+Haryana Sirsa Dabwali Chotala Chotala-Pz,29.7736111,74.525,Tube Well,12.8
+Haryana Sirsa Dabwali Ganga Ganga,29.7833333,74.6722222,Dug Well,15.2
+Haryana Sirsa Dabwali Kaluwana Kaluwana,29.7125,74.6347222,Dug Well,12.42
+Haryana Sirsa Dabwali Lohgarh Lohgarh,29.8333333,74.5166667,Dug Well,8.5
+Haryana Sirsa Dabwali Saktakhera Saktakhera,29.8916667,74.6361111,Dug Well,8.8
+Haryana Sirsa Dabwali Shergarh Shergarh-DW,29.9263889,74.6763889,Tube Well,7.89
+Haryana Sirsa Dabwali Tejakhera Tejakhera,29.8444444,74.5555556,Dug Well,13.2
+Haryana Sirsa Elllenabad Berwalakhurd Berwalakhurd,29.4527778,74.5680556,Dug Well,10.71
+Haryana Sirsa Elllenabad Dholpalia Dholpalia-DW,29.4208333,74.6,Dug Well,10.0
+Haryana Sirsa Elllenabad Karamsana Karamsana,29.3402778,74.63,Dug Well,10.0
+Haryana Sirsa Rania Mammer Khera Mammer Khera-Pz,29.6722222,74.6569444,Tube Well,20.5
+Haryana Sirsa Rania Sainpal Sainpal-Pz,29.6111111,74.6833333,Tube Well,38.5
+Punjab Bathinda Sangat Raike Kalan Raike Kalan,30.1305556,74.668056,Dug Well,4.55
+Punjab Fazilka Abohar Abohar Abohar,30.1477778,74.191667,Dug Well,1.4
+Punjab Fazilka Abohar Bazirdpura Bazirdpura,29.9583333,74.383333,Dug Well,7.33
+Punjab Fazilka Abohar Kundal Kundal1,30.2152778,74.269167,Dug Well,1.63
+Punjab Fazilka Abohar Malukpur Malukpur-Pz,30.1347222,74.347222,Tube Well,3.7
+Punjab Fazilka Abohar Muradwala Dal Muradwala Dal-Pz,30.2680556,74.254167,Tube Well,2.31
+Punjab Fazilka Abohar Ramsara Ramsara-Pz,30.0625,74.2125,Tube Well,4.54
+Punjab Fazilka Abohar Sherewala Sherewala-Pz,29.9763889,74.166667,Tube Well,8.13
+Punjab Fazilka Abohar Sitoganno Sitoganno,30.0375,74.345833,Dug Well,2.21
+Punjab Fazilka Fazilka Arniwala Bannawala,30.2819444,74.027778,Tube Well,2.24
+Punjab Fazilka Fazilka Asifwala Asifwala-Pz,30.3722222,73.951389,Tube Well,5.73
+Punjab Fazilka Fazilka Dipulana Dipulana-Pz,30.4527778,74.098611,Tube Well,6.65
+Punjab Fazilka Fazilka Mauzzam Mahuana-Pz,30.3708333,74.222222,Tube Well,4.3
+Punjab Fazilka Fazilka Pancha Wali Pancha Wali-Pz,30.4083333,74.041389,Tube Well,10.7
+Punjab Fazilka Fazilka Singhpura Singhpura-Pz,30.3625,74.145833,Tube Well,1.7
+Punjab Fazilka Jalalabad Chak Khere Wala Chak Khere Wala-Pz,30.4961111,74.2125,Tube Well,7.69
+Punjab Fazilka Jalalabad Hamed Saidoke Hamed Saidoke-Pz,30.5244444,74.116667,Tube Well,15.56
+Punjab Fazilka Jalalabad Ladhuwala Ladhuwala,30.5319444,74.385556,Dug Well,2.5
+Punjab Fazilka Khuian Sarwar Danewal Satkosi Danewal Satkosi,30.1986111,74.0375,Dug Well,3.74
+Punjab Fazilka Khuian Sarwar Danger Khera Danger Khera-Pz,30.2097222,74.166667,Tube Well,3.75
+Punjab Fazilka Khuian Sarwar Khuiansarwar Khuiansarwar- Pz,30.1127778,74.077778,Tube Well,2.06
+Punjab Fazilka Khuian Sarwar Nihalkhera Nihalkhera,30.2377778,74.137778,Dug Well,2.78
+Punjab Fazilka Khuian Sarwar Pattiwalla Pattiwalla-Pz,30.0625,74.069444,Tube Well,3.01
+Punjab Firozpur Firozpur Jaimalwala Jaimal wala-Pz,30.0577778,74.341667,Tube Well,9.9
+Punjab Muktsar Lambi Abulkharana Abulkharana-Pz,30.1336111,74.511389,Tube Well,3.54
+Punjab Muktsar Lambi Bhiti Wala Bhiti Wala-Pz,29.9761111,74.497778,Tube Well,3.68
+Punjab Muktsar Lambi Giddarbaha Giddarbaha-Pz,30.2163889,74.646389,Tube Well,2.8
+Punjab Muktsar Lambi Husnar Husnar-Pz,30.2219444,74.638611,Tube Well,4.03
+Punjab Muktsar Lambi Khirkian Wala Khirkian Wala-Pz,30.4472222,74.626389,Tube Well,1.85
+Punjab Muktsar Lambi Kot Bhai Kot Bhai- DW,30.2675,74.696667,Dug Well,7.4
+Punjab Muktsar Lambi Lambi Lambi-Pz,30.0583333,74.603333,Tube Well,1.22
+Punjab Muktsar Lambi Phulu Khera Phulu Khera-Pz,30.0638889,74.461389,Tube Well,3.45
+Punjab Muktsar Lambi Sehna Sehna khera-Pz,30.0522222,74.539722,Tube Well,2.9
+Punjab Muktsar Lambi Sheikh Sheikh-Pz,30.3097222,74.624722,Tube Well,2.89
+Punjab Muktsar Malout Alam Wala Alam Wala,30.2675,74.420556,Dug Well,5.5
+Punjab Muktsar Malout Jandwala Jandwala-Pz,30.2041667,74.533333,Tube Well,1.65
+Punjab Muktsar Malout Kabar Wala Kabar Wala,30.1930556,74.411111,Dug Well,4.88
+Punjab Muktsar Malout Khunde Halal Khunde Halal-Pz,30.3641667,74.403333,Tube Well,2.42
+Punjab Muktsar Malout Kollian Wali Kollian Wali-pz,30.1336111,74.470278,Tube Well,3.68
+Punjab Muktsar Malout Ratta Khera Chota Ratta Khera Chota-Pz,30.5147222,74.698889,Tube Well,2.87
+,30.3680556,74.522222,Dug Well,1.77
+Punjab Muktsar Muktsar Doda Doda,30.3888889,74.633333,Dug Well,2.7
+Punjab Muktsar Muktsar Doda Doda-Pz,30.3355556,74.623056,Tube Well,3.0
+Punjab Muktsar Muktsar Muktsar Muktsar,30.4583333,74.516667,Dug Well,4.96
+Punjab Muktsar Muktsar Rupana Rupana-Pz,30.4119444,74.523611,Tube Well,3.2
+Rajasthan Bikaner Khajuwala 6 Pb 6 Pb,28.669,72.75,Tube Well,15.68
+Rajasthan Bikaner Khajuwala Chhatargarh Chhatargarh,28.667,73.133,Dug Well,30.21
+,28.693,72.591,Tube Well,19.95
+Rajasthan Bikaner Khajuwala Sattasar Sattasar,28.592,73.192,Dug Well,30.06
+Rajasthan Bikaner Lunkaransar Arjansar Arjansar,28.933,73.883,Dug Well,20.16
+Rajasthan Bikaner Lunkaransar Baderan Baderan,28.701,73.764,Dug Well,37.98
+Rajasthan Bikaner Lunkaransar Binjawari Dw Binjawari Dw,28.462,73.464,Dug Well,8.15
+Rajasthan Bikaner Lunkaransar Hanseran Hanseran,28.44,73.642,Tube Well,56.51
+Rajasthan Bikaner Lunkaransar Hariasar Hariasar,28.576,73.811,Dug Well,32.75
+Rajasthan Bikaner Lunkaransar Kharbaro Kharbaro,28.933,73.408,Dug Well,7.54
+Rajasthan Bikaner Lunkaransar Khirera Khirera,28.479,73.558,Dug Well,8.04
+Rajasthan Bikaner Lunkaransar Lakhansar Lakhansar_Dw,28.867,73.35,Dug Well,10.8
+Rajasthan Bikaner Lunkaransar Lalera Lalera1,28.533,73.563,Tube Well,31.1
+,28.633,73.6,Tube Well,7.75
+Rajasthan Bikaner Lunkaransar Lunkaransar Lunkaransar1,28.492,73.75,Tube Well,53.75
+Rajasthan Bikaner Lunkaransar Mahajan-Piezometer Mahajan-Piezometer,28.767,73.817,Tube Well,38.59
+Rajasthan Bikaner Lunkaransar Malkisar Malkisar,28.667,73.919,Dug Well,16.21
+Rajasthan Bikaner Lunkaransar Manaria Manaria,28.758,73.772,Dug Well,49.65
+Rajasthan Bikaner Lunkaransar Raner Raner,28.885,73.288,Dug Well,13.82
+Rajasthan Bikaner Lunkaransar Sangrew Sangrew,28.7,73.883,Tube Well,25.6
+Rajasthan Churu Sardarshahar Aspalsar Aspalsar,28.577,74.504,Dug Well,43.58
+Rajasthan Churu Sardarshahar Khundia Khundia,28.414,74.253,Dug Well,53.25
+Rajasthan Churu Sardarshahar Sardarshahar Sardarshahar,28.439,74.486,Tube Well,35.99
+Rajasthan Ganganagar Anupgarh Anupgarh Anupgarh1,29.191,73.219,Dug Well,18.15
+Rajasthan Ganganagar Anupgarh Banda Colony Banda Colony,29.308,73.229,Tube Well,10.23
+Rajasthan Ganganagar Anupgarh Khal Khal,29.083,73.367,Dug Well,9.16
+Rajasthan Ganganagar Anupgarh Ramsinghpura Ramsinghpura,29.167,73.375,Dug Well,15.01
+Rajasthan Ganganagar Ganganagar Chunawad Chunawad,29.825,73.729,Dug Well,9.42
+Rajasthan Ganganagar Ganganagar Tatarsar Tatarsar,29.808,73.733,Dug Well,11.62
+Rajasthan Ganganagar Karanpur Karanpur Karanpur1,29.817,73.45,Dug Well,5.45
+Rajasthan Ganganagar Karanpur Rupanagar Rupanagar,29.796,73.446,Dug Well,6.3
+Rajasthan Ganganagar Padampur Binjbalia Binjbalia,29.633,73.767,Dug Well,14.62
+Rajasthan Ganganagar Padampur Delwan Delwan,29.725,73.596,Dug Well,9.46
+Rajasthan Ganganagar Padampur Ganguwala Ganguwala,29.596,73.617,Dug Well,12.2
+Rajasthan Ganganagar Padampur Narsinghpur Narsinghpur,29.683,73.858,Dug Well,17.34
+Rajasthan Ganganagar Raisinghnagar Gajsinghpura Gajsinghpura,29.633,73.45,Dug Well,7.94
+Rajasthan Ganganagar Raisinghnagar Jagatsinghwala Jagatsinghwala,29.513,73.617,Dug Well,10.14
+Rajasthan Ganganagar Raisinghnagar Muklawa Muklawa,29.521,73.583,Dug Well,10.27
+Rajasthan Ganganagar Raisinghnagar Raisinghnagar Raisinghnagar,29.542,73.45,Dug Well,9.77
+Rajasthan Ganganagar Sadulshahar Ganeshgarh Ganeshgarh,29.746,73.9,Dug Well,16.1
+Rajasthan Ganganagar Sadulshahar Lalgarh Lalgarh,29.856,73.988,Tube Well,16.24
+Rajasthan Ganganagar Sadulshahar Lalgarh Jatan Lalgarh Jatan,29.842,74.022,Dug Well,17.73
+Rajasthan Ganganagar Sadulshahar Sunderpura Sunderpura_Dw,29.799,74.089,Dug Well,23.87
+Rajasthan Ganganagar Sadulshahar Suranwali Suranwali,29.696,73.917,Dug Well,19.12
+Rajasthan Ganganagar Sri Vijaynagar Gomanwali Gomanwali,29.033,73.433,Dug Well,6.42
+Rajasthan Ganganagar Sri Vijaynagar Jaitsar Jaitsar,29.354,73.633,Dug Well,7.5
+Rajasthan Ganganagar Sri Vijaynagar Jaitsar Jaitsar,29.336,73.688,Tube Well,7.95
+Rajasthan Ganganagar Suratgarh Bhopalpura Bhopalpura,29.033,73.605,Dug Well,3.05
+Rajasthan Ganganagar Suratgarh Birdhwal Birdhwal1,29.117,73.919,Dug Well,38.63
+Rajasthan Ganganagar Suratgarh Harisinghpura Harisinghpura,29.129,73.788,Dug Well,17.61
+Rajasthan Ganganagar Suratgarh Lalgariya Lalgariya,29.1,73.717,Dug Well,23.87
+Rajasthan Ganganagar Suratgarh Padampura Padampura,29.275,73.775,Dug Well,1.93
+Rajasthan Ganganagar Suratgarh Pipasar Pipasar,29.05,73.854,Dug Well,40.31
+Rajasthan Ganganagar Suratgarh Piperan Piperan,29.248,73.9,Dug Well,8.34
+Rajasthan Ganganagar Suratgarh Rayanwali Rayanwali,29.183,73.95,Dug Well,18.36
+Rajasthan Ganganagar Suratgarh Rayanwali Shallow Rayanwali Shallow,29.185,73.951,Tube Well,17.24
+Rajasthan Hanumangarh Hanumangarh Chak Sampatnagar Chak Sampatnagar2,29.697,74.294,Tube Well,26.21
+Rajasthan Hanumangarh Hanumangarh Chohlinyawali Chohlinyawali,29.379,74.271,Dug Well,7.89
+Rajasthan Hanumangarh Hanumangarh Dholipal Dholipal,29.758,74.267,Dug Well,24.01
+Rajasthan Hanumangarh Hanumangarh Hanumangarh Rau Hanumangarh Rau,29.617,74.283,Tube Well,24.3
+Rajasthan Hanumangarh Hanumangarh Kohla Kohla,29.561,74.333,Dug Well,25.36
+Rajasthan Hanumangarh Hanumangarh Pakkasarna Pakkasarna,29.683,74.163,Dug Well,30.04
+Rajasthan Hanumangarh Hanumangarh Pale Wali Dhani Pale Wali Dhani,29.683,74.1,Tube Well,25.92
+Rajasthan Hanumangarh Hanumangarh Satipura Satipura,29.625,74.317,Dug Well,28.85
+Rajasthan Hanumangarh Pilibanga Goluwala Goluwala,29.633,74.06,Dug Well,29.78
+Rajasthan Hanumangarh Pilibanga Kalibanga-Piezometer Kalibanga-Piezometer,29.475,74.127,Tube Well,26.01
+Rajasthan Hanumangarh Pilibanga Lakhasar Lakhasar1,29.563,73.971,Dug Well,23.5
+Rajasthan Hanumangarh Pilibanga Panditawali Panditawali,29.413,74.2,Dug Well,10.09
+Rajasthan Hanumangarh Pilibanga Sardarpura Sardarpura,29.283,74.171,Dug Well,6.85
+Rajasthan Hanumangarh Pilibanga Suratgarh Suratgarh,29.467,73.933,Tube Well,8.9
+Rajasthan Hanumangarh Rawatsar Bisrasar Bisrasar,28.867,74.278,Dug Well,44.95
+Rajasthan Hanumangarh Rawatsar Gandehali Gandehali,29.217,74.533,Dug Well,5.12
+Rajasthan Hanumangarh Rawatsar Lakheran Lakheran,28.975,74.292,Dug Well,36.3
+Rajasthan Hanumangarh Rawatsar Pallu Pallu,28.917,74.2,Dug Well,43.19
+Rajasthan Hanumangarh Rawatsar Purabsar Purabsar,29.033,74.283,Dug Well,30.7
+Rajasthan Hanumangarh Rawatsar Rawatsar Rawatsar,29.253,74.414,Dug Well,1.91
+,29.875,74.467,Tube Well,13.07
+Rajasthan Hanumangarh Sangariya Bolanwali Bolanwali,29.838,74.41,Dug Well,14.0
+Rajasthan Hanumangarh Tibi Chistian Chistian,29.359,74.599,Tube Well,35.49
+Rajasthan Hanumangarh Tibi Salewali Salewali,29.7,74.488,Dug Well,14.44
